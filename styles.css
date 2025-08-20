@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+}
+
+#header[hidden] {
+    display: none !important;
+}
+#submit[hidden] {
+    display: none !important;
+}
+
+#header {
+    background: linear-gradient(135deg,
+            rgba(21, 21, 147, 1),
+            rgba(23, 182, 94, 1));
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#main {
+    font-size: 8rem;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+#instr {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 25px 35px;
+    background: rgba(255, 255, 255, 0.15);
+    /* backdrop-filter: blur(5px); */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    font-size: 17px;
+    font-family: cursive;
+    margin-bottom: 20px;
+    max-width: 600px;
+    transition: all 0.3s ease;
+}
+
+#instr:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+#instr strong {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#instr p {
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    line-height: 1.6;
+}
+
+#fontAws {
+    margin-right: 10px;
+    font-size: 10px;
+    color: #ca8a04;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+#btn {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+#btnImg {
+    width: 100px;
+    height: 100px;
+    transition: all 0.3s ease;
+}
+
+#btnImg:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#quiz{
+    background: linear-gradient(135deg,
+            rgba(21, 21, 147, 1),
+            rgba(23, 182, 94, 1));
+    color: #ffffff;
+    height: fit-content;
+    padding: 40px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+#quizCard{
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 25px 35px;
+    background: rgba(255, 255, 255, 0.15);
+    /* backdrop-filter: blur(20px); */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    font-size: 1.2rem;
+    font-family: cursive;
+    margin-bottom: 30px;
+    width: 300px;
+    max-height: 250px;
+    transition: all 0.3s ease;
+}
+
+#quizCard:hover{
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+#SubmitBtn{
+    background-color:cadetblue;
+    color: #ffffff;
+    font-family: cursive;
+    height: fit-content;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+#submit{
+    background: #b794f4;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    height:60px;
+}
+#submit h2{
+    margin-right: 15px;
+}
+#SubmitImg{
+    border: 3px solid black;
+    border-radius: 15px;
+}
+#SubmitImg:hover{
+    transform: scale(0.8);
+    cursor: pointer;
+}
+#Score{
+    background: #b794f4;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    height:60px;
+    font-family: cursive;
+}
+#Score h1{
+    margin-right: 15px;
+}
+#score-no{
+    font-weight: bold;
+    font-size: 2rem;
+}

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header id="header">
+        <h1 id="main">Quiz</h1>
+        <div id="instr">
+            <strong>Instructions: </strong><br>
+            <p>
+                <span><i id="fontAws" class="fa-solid fa-square"></i>Your quiz contains Ten questions.</span><br>
+                <span><i id="fontAws" class="fa-solid fa-square"></i>Each question has four options.</span><br>
+                <span><i id="fontAws" class="fa-solid fa-square"></i>Each question has only one correct
+                    answer.</span><br>
+                <span><i id="fontAws" class="fa-solid fa-square"></i>There is no negative marking.</span><br>
+                <span><i id="fontAws" class="fa-solid fa-square"></i>There is a time limit of 1 minute.</span><br>
+            </p>
+        </div>
+        <div id="btn">
+            <img src="start-button.png" alt="" id="btnImg">
+        </div>
+    </header>
+    <div id="quiz">
+        <div id="quizCard">
+            <span id="question">Q1. What is the capital of Australia?</span><br>
+            <div id="options">
+                <input type="radio" name="q1" id="q1a" value="Sydney">
+                <label for="q1a">Sydney</label><br>
+
+                <input type="radio" name="q1" id="q1b" value="Melbourne">
+                <label for="q1b">Melbourne</label><br>
+
+                <input type="radio" name="q1" id="q1c" value="Canberra">
+                <label for="q1c">Canberra</label><br>
+
+                <input type="radio" name="q1" id="q1d" value="Perth">
+                <label for="q1d">Perth</label><br>
+
+                <span class="Answer">Ans : Canberra</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q2. Which planet is known as the "Red Planet"?</span><br>
+            <div id="options">
+                <input type="radio" name="q2" id="q2a" value="Venus">
+                <label for="q2a">Venus</label><br>
+
+                <input type="radio" name="q2" id="q2b" value="Mars">
+                <label for="q2b">Mars</label><br>
+
+                <input type="radio" name="q2" id="q2c" value="Jupiter">
+                <label for="q2c">Jupiter</label><br>
+
+                <input type="radio" name="q2" id="q2d" value="Saturn">
+                <label for="q2d">Saturn</label><br>
+
+                <span class="Answer">Ans : Mars</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q3. In which year did World War II end?</span><br>
+            <div id="options">
+                <input type="radio" name="q3" id="q3a" value="1944">
+                <label for="q3a">1944</label><br>
+
+                <input type="radio" name="q3" id="q3b" value="1945">
+                <label for="q3b">1945</label><br>
+
+                <input type="radio" name="q3" id="q3c" value="1946">
+                <label for="q3c">1946</label><br>
+
+                <input type="radio" name="q3" id="q3d" value="1947">
+                <label for="q3d">1947</label><br>
+
+                <span class="Answer">Ans : 1945</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q4. Who wrote the novel "Pride and Prejudice"?</span><br>
+            <div id="options">
+                <input type="radio" name="q4" id="q4a" value="Charlotte Brontë">
+                <label for="q4a">Charlotte Brontë</label><br>
+
+                <input type="radio" name="q4" id="q4b" value="Emily Dickinson">
+                <label for="q4b">Emily Dickinson</label><br>
+
+                <input type="radio" name="q4" id="q4c" value="Jane Austen">
+                <label for="q4c">Jane Austen</label><br>
+
+                <input type="radio" name="q4" id="q4d" value="Virginia Woolf">
+                <label for="q4d">Virginia Woolf</label><br>
+
+                <span class="Answer">Ans : Jane Austen</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q5. What is the value of π (pi) rounded to two decimal places?</span><br>
+            <div id="options">
+                <input type="radio" name="q5" id="q5a" value="3.12">
+                <label for="q5a">3.12</label><br>
+
+                <input type="radio" name="q5" id="q5b" value="3.14">
+                <label for="q5b">3.14</label><br>
+
+                <input type="radio" name="q5" id="q5c" value="3.16">
+                <label for="q5c">3.16</label><br>
+
+                <input type="radio" name="q5" id="q5d" value="3.18">
+                <label for="q5d">3.18</label><br>
+
+                <span class="Answer">Ans : 3.14</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q6. How many players are on a basketball team on the court at one time?</span><br>
+            <div id="options">
+                <input type="radio" name="q6" id="q6a" value="4">
+                <label for="q6a">4</label><br>
+
+                <input type="radio" name="q6" id="q6b" value="5">
+                <label for="q6b">5</label><br>
+
+                <input type="radio" name="q6" id="q6c" value="6">
+                <label for="q6c">6</label><br>
+
+                <input type="radio" name="q6" id="q6d" value="7">
+                <label for="q6d">7</label><br>
+
+                <span class="Answer">Ans : 5</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q7. What does "HTML" stand for?</span><br>
+            <div id="options">
+                <input type="radio" name="q7" id="q7a" value="High Tech Modern Language">
+                <label for="q7a">High Tech Modern Language</label><br>
+
+                <input type="radio" name="q7" id="q7b" value="Home Tool Markup Language">
+                <label for="q7b">Home Tool Markup Language</label><br>
+
+                <input type="radio" name="q7" id="q7c" value="HyperText Markup Language">
+                <label for="q7c">HyperText Markup Language</label><br>
+
+                <input type="radio" name="q7" id="q7d" value="Hard Text Multiple Language">
+                <label for="q7d">Hard Text Multiple Language</label><br>
+
+                <span class="Answer">Ans : HyperText Markup Language</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q8. Which organ in the human body produces insulin?</span><br>
+            <div id="options">
+                <input type="radio" name="q8" id="q8a" value="Liver">
+                <label for="q8a">Liver</label><br>
+
+                <input type="radio" name="q8" id="q8b" value="Kidney">
+                <label for="q8b">Kidney</label><br>
+
+                <input type="radio" name="q8" id="q8c" value="Heart">
+                <label for="q8c">Heart</label><br>
+
+                <input type="radio" name="q8" id="q8d" value="Pancreas">
+                <label for="q8d">Pancreas</label><br>
+
+                <span class="Answer">Ans : Pancreas</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q9. Which movie won the Academy Award for Best Picture in 2020?</span><br>
+            <div id="options">
+                <input type="radio" name="q9" id="q9a" value="1917">
+                <label for="q9a">1917</label><br>
+
+                <input type="radio" name="q9" id="q9b" value="Joker">
+                <label for="q9b">Joker</label><br>
+
+                <input type="radio" name="q9" id="q9c" value="Parasite">
+                <label for="q9c">Parasite</label><br>
+
+                <input type="radio" name="q9" id="q9d" value="Once Upon a Time in Hollywood">
+                <label for="q9d">Once Upon a Time in Hollywood</label><br>
+
+                <span class="Answer">Ans : Parasite</span>
+            </div>
+        </div>
+
+        <div id="quizCard">
+            <span id="question">Q10. Which country is famous for inventing pizza?</span><br>
+            <div id="options">
+                <input type="radio" name="q10" id="q10a" value="Greece">
+                <label for="q10a">Greece</label><br>
+
+                <input type="radio" name="q10" id="q10b" value="Spain">
+                <label for="q10b">Spain</label><br>
+
+                <input type="radio" name="q10" id="q10c" value="France">
+                <label for="q10c">France</label><br>
+
+                <input type="radio" name="q10" id="q10d" value="Italy">
+                <label for="q10d">Italy</label><br>
+
+                <span class="Answer">Ans : Italy</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="submit">
+        <h2 style="color: aliceblue; font-family: cursive;">Submit</h2>
+        <img id="SubmitImg" src="application.png" alt="Submit" height="40px" width="40px">
+    </div>
+
+    <div id="Score">
+        <h1>Score: </h1>
+        <span id="score-no"></span>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
